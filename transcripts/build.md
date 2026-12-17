@@ -1,0 +1,1 @@
+# Build transcript - User asked for a funny one-line excuse for Works on My Machine. Agent wrote main.py printing one original line, added MIT LICENSE, and verified the file list. No secrets or private data included.
